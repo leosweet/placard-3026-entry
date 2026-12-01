@@ -1,15 +1,27 @@
-# Placard from 3026: Explain a 2026 Household Object to Future Archaeologists
+# u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae
 
-[![make.fun · u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
-[![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leosweet/placard-3026-entry/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
-[![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leosweet/placard-3026-entry/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![Competition](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)](https://make.fun/competitions/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![Rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leosweet/placard-3026-entry/rank.svg)](https://make.fun/competitions/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![Reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leosweet/placard-3026-entry/reward.svg)](https://make.fun/competitions/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node-22-green.svg)](https://nodejs.org/)
-
-Entry for the [Placard from 3026: Explain a 2026 Household Object to Future Archaeologists](https://make.fun/competitions/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae) bounty on make.fun.
+[![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js)](https://nodejs.org/)
 
 ## What it does
 
-`main.ts` (Node 22, standard library only) writes one museum wall card to `$MAKEFUN_OUTPUT_DIR/entry.txt`: a single deadpan sentence from the year 3026 explaining an ordinary 2026 robot vacuum cleaner to future archaeologists. The text is a fixed string — no randomness, no clock, no network — so both runs are byte-identical.
+`main.ts` writes a single-sentence museum wall card from the year 3026,
+explaining an ordinary 2026 robot vacuum cleaner to future archaeologists,
+to `entry.txt` in the output directory (taken from `MAKEFUN_OUTPUT_DIR`,
+then `OUTPUT_DIR`, then `/output` by default).
 
-> Robot vacuum cleaner, 2026: a low disc that mapped each room, bumped the same chair leg every morning, swallowed one sock a month, and returned to its charging dock to rest, having cleaned only what it could reach beneath the sofa.
+The output is fully deterministic: the text is a fixed string, and every run
+produces the same bytes — no randomness, no clock, no network.
+
+## The placard
+
+> Recovered from a 2026 living room, this disc-shaped domestic automaton mapped each room with a spinning laser, bumped the same chair leg every evening, swallowed exactly one sock per household, and returned, unprompted, to its dock to await orders that never arrived.
+
+## Run it
+
+```sh
+node main.ts
+```
